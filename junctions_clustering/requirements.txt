@@ -1,0 +1,11 @@
+numpy
+scipy
+pandas
+matplotlib
+seaborn
+scikit-image
+scikit-learn
+tifffile
+tensorflow
+umap-learn
+hdbscan
